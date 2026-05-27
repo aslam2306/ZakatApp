@@ -149,7 +149,7 @@
                         android:id="@+id/textGithubUrl"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:text="https://github.com/yourprofile/zakat-gold-calculator"
+                        android:text="https://github.com/aslam2306/ZakatApp"
                         android:textColor="#1976D2"
                         android:textSize="14sp"
                         android:textStyle="bold|italic"
