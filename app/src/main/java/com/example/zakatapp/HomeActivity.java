@@ -125,7 +125,7 @@ public class HomeActivity extends AppCompatActivity {
         if (item.getItemId() == R.id.item_share){
             Intent shareIntent = new Intent(Intent.ACTION_SEND);
             shareIntent.setType("text/plain");
-            shareIntent.putExtra(Intent.EXTRA_TEXT, "Please use my application - https://t.co/app");
+            shareIntent.putExtra(Intent.EXTRA_TEXT, "https://github.com/aslam2306/ZakatApp");
             startActivity(Intent.createChooser(shareIntent, null));
             return true;
         } else if (item.getItemId() == R.id.item_about){
